@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:525a2b61-e056-4978-95d3-e011a5227152",
+  "serialNumber": "urn:uuid:aa9d75b6-de92-49c0-a407-969a09bd4ea6",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-01T13:30:26Z",
+    "timestamp": "2026-12-01T14:00:07Z",
     "tools": {
       "components": [
         {
@@ -187,7 +187,7 @@
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "f61c7e7b81e9249b0f6a05914eff9d54fb09f4a0"
+              "content": "5f0d7ea6c11d03b0d94d134fde26e9067a1a0f6c"
             }
           ],
           "type": "build-meta"
@@ -269,7 +269,7 @@
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "63e78ca6cd446c0ad166d14f03ed99e7efb3896d"
+              "content": "0a917cfed2023d77d64195173cc7ba9093397a14"
             }
           ],
           "type": "build-meta"
@@ -319,11 +319,11 @@
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-core@4.2.2?package-id=6a1b154238e594aa",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-core@4.2.2.rhlw-00008?package-id=9daa3d35696b60a2",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-core",
-      "version": "4.2.2",
+      "version": "4.2.2.rhlw-00008",
       "licenses": [
         {
           "license": {
@@ -331,15 +331,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-core:4.2.2:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-core@4.2.2",
+      "cpe": "cpe:2.3:a:apache:cxf-core:4.2.2.rhlw-00008:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-core@4.2.2.rhlw-00008",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "2fb7838332f23637f91b18274d5c68b14e9741d2"
+              "content": "95bd9375bff6ee82b95cdb5bb26a6b43e32c5cf4"
             }
           ],
           "type": "build-meta"
@@ -364,11 +364,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_core:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_core:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -384,16 +384,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-core-4.2.2.jar"
+          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-core-4.2.2.rhlw-00008.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@4.2.2?package-id=447217a09ba84a18",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@4.2.2.rhlw-00008?package-id=b18a9f4b3ab1ff92",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-frontend-jaxrs",
-      "version": "4.2.2",
+      "version": "4.2.2.rhlw-00008",
       "licenses": [
         {
           "license": {
@@ -401,15 +401,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-frontend-jaxrs:4.2.2:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@4.2.2",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-frontend-jaxrs:4.2.2.rhlw-00008:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@4.2.2.rhlw-00008",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "188ed4e2ac696af4b5119e054b5799410a777803"
+              "content": "eb4b7909eedbb3d04985ee5ddfd2007b1e8ef9fe"
             }
           ],
           "type": "build-meta"
@@ -434,11 +434,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_frontend_jaxrs:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_frontend_jaxrs:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -454,16 +454,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-frontend-jaxrs-4.2.2.jar"
+          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-frontend-jaxrs-4.2.2.rhlw-00008.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@4.2.2?package-id=bbac6f8f73c45a4c",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@4.2.2.rhlw-00008?package-id=30d3a99c66f2f0d8",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-client",
-      "version": "4.2.2",
+      "version": "4.2.2.rhlw-00008",
       "licenses": [
         {
           "license": {
@@ -471,15 +471,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-client:4.2.2:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@4.2.2",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-client:4.2.2.rhlw-00008:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@4.2.2.rhlw-00008",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "dc42959e89372f81f6b51452d388fa18ad0755b8"
+              "content": "103e224774c7f563b4d99247a85db77a0428c268"
             }
           ],
           "type": "build-meta"
@@ -504,11 +504,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_rs_client:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_rs_client:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -524,7 +524,7 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-client-4.2.2.jar"
+          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-client-4.2.2.rhlw-00008.jar"
         }
       ]
     },
@@ -809,11 +809,11 @@
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-security@4.2.2?package-id=5fa60915d3936b4c",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-security@4.2.2.rhlw-00008?package-id=4dd94640832ca98e",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-security",
-      "version": "4.2.2",
+      "version": "4.2.2.rhlw-00008",
       "licenses": [
         {
           "license": {
@@ -821,15 +821,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-security:4.2.2:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-security@4.2.2",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-security:4.2.2.rhlw-00008:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-security@4.2.2.rhlw-00008",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "46a84b57851d07064abd89a0a0797f8382b19512"
+              "content": "a237013b12a431cfae3ce4c14e579c658c1e8aec"
             }
           ],
           "type": "build-meta"
@@ -854,11 +854,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_security:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_security:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -874,16 +874,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-security-4.2.2.jar"
+          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-security-4.2.2.rhlw-00008.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.2?package-id=b4296e057995c46b",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.2.rhlw-00008?package-id=31b59dbb72ead270",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-transports-http",
-      "version": "4.2.2",
+      "version": "4.2.2.rhlw-00008",
       "licenses": [
         {
           "license": {
@@ -891,15 +891,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-transports-http:4.2.2:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.2",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-transports-http:4.2.2.rhlw-00008:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.2.rhlw-00008",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "4966dbe45271de445b731d8d43734a1d9aa5edef"
+              "content": "c88c46f0e9e6fcdcfb8a517755f98b26a88540a5"
             }
           ],
           "type": "build-meta"
@@ -924,11 +924,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_transports_http:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_transports_http:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -944,16 +944,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-transports-http-4.2.2.jar"
+          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-transports-http-4.2.2.rhlw-00008.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-spring-boot-autoconfigure@4.2.2?package-id=ac6fdd664c553784",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-spring-boot-autoconfigure@4.2.2.rhlw-00008?package-id=ea1fb46a20918fdb",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-spring-boot-autoconfigure",
-      "version": "4.2.2",
+      "version": "4.2.2.rhlw-00008",
       "licenses": [
         {
           "license": {
@@ -961,15 +961,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-spring-boot-autoconfigure:4.2.2:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-spring-boot-autoconfigure@4.2.2",
+      "cpe": "cpe:2.3:a:apache:cxf-spring-boot-autoconfigure:4.2.2.rhlw-00008:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-spring-boot-autoconfigure@4.2.2.rhlw-00008",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "ec81087e75008f07c8e0ad2672ea9b2f4a8c5162"
+              "content": "a5e53587d337cdf5282d1bd81d22f92621b47cb9"
             }
           ],
           "type": "build-meta"
@@ -994,11 +994,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_spring_boot_autoconfigure:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_spring_boot_autoconfigure:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -1014,16 +1014,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-spring-boot-autoconfigure-4.2.2.jar"
+          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-spring-boot-autoconfigure-4.2.2.rhlw-00008.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-spring-boot-starter-jaxrs@4.2.2?package-id=803b21753c5fbe44",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-spring-boot-starter-jaxrs@4.2.2.rhlw-00008?package-id=1b97772d98fefe70",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-spring-boot-starter-jaxrs",
-      "version": "4.2.2",
+      "version": "4.2.2.rhlw-00008",
       "licenses": [
         {
           "license": {
@@ -1031,15 +1031,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-spring-boot-starter-jaxrs:4.2.2:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-spring-boot-starter-jaxrs@4.2.2",
+      "cpe": "cpe:2.3:a:apache:cxf-spring-boot-starter-jaxrs:4.2.2.rhlw-00008:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-spring-boot-starter-jaxrs@4.2.2.rhlw-00008",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "30f99df5931551cd098a3ec6a7b9deaf4a2f9b65"
+              "content": "c12e654dfc6a7e0b44ee5cc419bf76d7a25e05c9"
             }
           ],
           "type": "build-meta"
@@ -1064,11 +1064,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_spring_boot_starter_jaxrs:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_spring_boot_starter_jaxrs:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:4.2.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:4.2.2.rhlw-00008:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -1084,7 +1084,7 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-spring-boot-starter-jaxrs-4.2.2.jar"
+          "value": "/lw-apache-cxf-sample-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-spring-boot-starter-jaxrs-4.2.2.rhlw-00008.jar"
         }
       ]
     },
@@ -1596,7 +1596,7 @@
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?package-id=464d15c1bdc07367",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?package-id=157de395d20e50d6",
       "type": "library",
       "group": "com.fasterxml.jackson.core",
       "name": "jackson-annotations",
@@ -1616,7 +1616,7 @@
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "b1bc1868bf02dc0bd6c7836257a036a331005309"
+              "content": "4015e6718e636056121ad1409b4cc318da834b44"
             }
           ],
           "type": "build-meta"
@@ -2486,7 +2486,7 @@
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.4?package-id=8e709c70731c67d7",
+      "bom-ref": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.4?package-id=55e712ae6f01d477",
       "type": "library",
       "group": "jakarta.xml.bind",
       "name": "jakarta.xml.bind-api",
@@ -2506,7 +2506,7 @@
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "d6d2327f3817d9a33a3b6b8f2e15a96bc2e7afdc"
+              "content": "7eb5707cf839ee711cbd2b18c61c778214237f35"
             }
           ],
           "type": "build-meta"
@@ -2584,7 +2584,7 @@
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.6?package-id=056cb1b950999d9f",
+      "bom-ref": "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.6?package-id=f5088df779370153",
       "type": "library",
       "group": "org.glassfish.jaxb",
       "name": "jaxb-core",
@@ -2604,7 +2604,7 @@
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "8e61282303777fc98a00cc3affd0560d68748a75"
+              "content": "f49a1af19d3e5f888a8db51d3b92b16eeabdfcb2"
             }
           ],
           "type": "build-meta"
@@ -2866,7 +2866,7 @@
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.6?package-id=6897468bd6810a9b",
+      "bom-ref": "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.6?package-id=e010cbda95fe4539",
       "type": "library",
       "group": "org.glassfish.jaxb",
       "name": "jaxb-runtime",
@@ -2886,7 +2886,7 @@
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "fb95ebb62564657b2fedfe165b859789ef3a8711"
+              "content": "1bf8501d441136ecc6635e618d209d94e79fdc61"
             }
           ],
           "type": "build-meta"
@@ -3371,7 +3371,7 @@
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.slf4j/jul-to-slf4j@2.0.17?package-id=a8e7a91409da565a",
+      "bom-ref": "pkg:maven/org.slf4j/jul-to-slf4j@2.0.17?package-id=577f5f69811a0eb8",
       "type": "library",
       "group": "org.slf4j",
       "name": "jul-to-slf4j",
@@ -3391,7 +3391,7 @@
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "524cb6ccc2b68a57604750e1ab8b13b5a786a6aa"
+              "content": "1eaf8defa0462e2d39c7212bbda945757a848038"
             }
           ],
           "type": "build-meta"
@@ -3633,7 +3633,7 @@
       ]
     },
     {
-      "bom-ref": "pkg:maven/ch.qos.logback/logback-classic@1.5.32?package-id=b049939908f1ebc6",
+      "bom-ref": "pkg:maven/ch.qos.logback/logback-classic@1.5.32?package-id=e010fc4e3a451dfd",
       "type": "library",
       "group": "ch.qos.logback",
       "name": "logback-classic",
@@ -3658,7 +3658,7 @@
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "2b1042c50f508f2eb402bd4d22ccbdf94cc37d2e"
+              "content": "29b40726fda2fa9258f70f87b103edfbdcedf01d"
             }
           ],
           "type": "build-meta"
@@ -3736,7 +3736,7 @@
       ]
     },
     {
-      "bom-ref": "pkg:maven/ch.qos.logback/logback-core@1.5.32?package-id=737d207840eed87e",
+      "bom-ref": "pkg:maven/ch.qos.logback/logback-core@1.5.32?package-id=d12349065fccefd8",
       "type": "library",
       "group": "ch.qos.logback",
       "name": "logback-core",
@@ -3761,7 +3761,7 @@
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "fdfb3ff9a842303d4a95207294a6c6bc64e2605d"
+              "content": "1cc433a9a2e51612a52854d1cd1d61d5be6d5376"
             }
           ],
           "type": "build-meta"
@@ -3860,7 +3860,7 @@
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "b8430fc07a79a91d965d40e1eca22c11f6bf441a"
+              "content": "5f4acf64dcab204190ac2039f62abd9e0c39f813"
             }
           ],
           "type": "build-meta"
@@ -4188,7 +4188,7 @@
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.17?package-id=5f301846c1a4c396",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.17?package-id=2dfeca8f85bfc67f",
       "type": "library",
       "group": "org.slf4j",
       "name": "slf4j-api",
@@ -4208,7 +4208,7 @@
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "d9e58ac9c7779ba3bf8142aff6c830617a7fe60f"
+              "content": "1f3ff0a30076139b858338d0a3cf62a654831bdd"
             }
           ],
           "type": "build-meta"
@@ -6553,7 +6553,7 @@
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.glassfish.jaxb/txw2@4.0.6?package-id=f5fa8c816f6c7426",
+      "bom-ref": "pkg:maven/org.glassfish.jaxb/txw2@4.0.6?package-id=b83dd2e3bd5dea9c",
       "type": "library",
       "group": "org.glassfish.jaxb",
       "name": "txw2",
@@ -6573,7 +6573,7 @@
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "4f4cd53b5ff9a2c5aa1211f15ed2569c57dfb044"
+              "content": "a4ea9638aa998c2276d1df8ddc791ae0fc5b5045"
             }
           ],
           "type": "build-meta"
@@ -6951,11 +6951,11 @@
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "b8430fc07a79a91d965d40e1eca22c11f6bf441a"
+          "content": "5f4acf64dcab204190ac2039f62abd9e0c39f813"
         },
         {
           "alg": "SHA-256",
-          "content": "3c5b6baa0d0c486acf93b6784f05af4195f058af1baed0779913b4b644c5a0cf"
+          "content": "157f33d5612c09e7cf76093dfcd28c50865b2ec3fc4e9df926ea267e210749ce"
         }
       ]
     }
@@ -6971,9 +6971,9 @@
     {
       "ref": "pkg:maven/com.lightwell/lw-apache-cxf-sample@1.0.0-SNAPSHOT?package-id=6d4c25327e979e39",
       "dependsOn": [
-        "pkg:maven/ch.qos.logback/logback-classic@1.5.32?package-id=b049939908f1ebc6",
-        "pkg:maven/ch.qos.logback/logback-core@1.5.32?package-id=737d207840eed87e",
-        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?package-id=464d15c1bdc07367",
+        "pkg:maven/ch.qos.logback/logback-classic@1.5.32?package-id=e010fc4e3a451dfd",
+        "pkg:maven/ch.qos.logback/logback-core@1.5.32?package-id=d12349065fccefd8",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?package-id=157de395d20e50d6",
         "pkg:maven/com.fasterxml.woodstox/woodstox-core@7.2.0?package-id=0240646233c8a3e8",
         "pkg:maven/com.fasterxml/classmate@1.7.3?package-id=a50a6f1a3c79fc95",
         "pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2?package-id=4236c5b122a3f9b0",
@@ -6984,18 +6984,18 @@
         "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0?package-id=d2ee616b05bea172",
         "pkg:maven/jakarta.validation/jakarta.validation-api@3.1.1?package-id=7f367f6e7663d4ba",
         "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@4.0.0?package-id=6479e0b664710241",
-        "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.4?package-id=8e709c70731c67d7",
-        "pkg:maven/org.apache.cxf/cxf-core@4.2.2?package-id=6a1b154238e594aa",
-        "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@4.2.2?package-id=447217a09ba84a18",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-client@4.2.2?package-id=bbac6f8f73c45a4c",
+        "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.4?package-id=55e712ae6f01d477",
+        "pkg:maven/org.apache.cxf/cxf-core@4.2.2.rhlw-00008?package-id=9daa3d35696b60a2",
+        "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@4.2.2.rhlw-00008?package-id=b18a9f4b3ab1ff92",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-client@4.2.2.rhlw-00008?package-id=30d3a99c66f2f0d8",
         "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@4.2.2?package-id=fdfc8011fba62f42",
         "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@4.2.2?package-id=04bd1ef673bd9321",
         "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@4.2.2?package-id=886509d9bad5336e",
         "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@4.2.2?package-id=0c5454dd44919010",
-        "pkg:maven/org.apache.cxf/cxf-rt-security@4.2.2?package-id=5fa60915d3936b4c",
-        "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.2?package-id=b4296e057995c46b",
-        "pkg:maven/org.apache.cxf/cxf-spring-boot-autoconfigure@4.2.2?package-id=ac6fdd664c553784",
-        "pkg:maven/org.apache.cxf/cxf-spring-boot-starter-jaxrs@4.2.2?package-id=803b21753c5fbe44",
+        "pkg:maven/org.apache.cxf/cxf-rt-security@4.2.2.rhlw-00008?package-id=4dd94640832ca98e",
+        "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.2.rhlw-00008?package-id=31b59dbb72ead270",
+        "pkg:maven/org.apache.cxf/cxf-spring-boot-autoconfigure@4.2.2.rhlw-00008?package-id=ea1fb46a20918fdb",
+        "pkg:maven/org.apache.cxf/cxf-spring-boot-starter-jaxrs@4.2.2.rhlw-00008?package-id=1b97772d98fefe70",
         "pkg:maven/org.apache.logging.log4j/log4j-api@2.25.4?package-id=e7a0547086195114",
         "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.25.4?package-id=1d9877576645e145",
         "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.21?package-id=8e943780d8cdc163",
@@ -7004,14 +7004,14 @@
         "pkg:maven/org.apache.ws.xmlschema/xmlschema-core@2.3.2?package-id=35528e455d1ce127",
         "pkg:maven/org.codehaus.woodstox/stax2-api@4.3.0?package-id=918ef0b48d3ad67a",
         "pkg:maven/org.eclipse.angus/angus-activation@2.0.3?package-id=a172cf045d3876f5",
-        "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.6?package-id=056cb1b950999d9f",
-        "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.6?package-id=6897468bd6810a9b",
-        "pkg:maven/org.glassfish.jaxb/txw2@4.0.6?package-id=f5fa8c816f6c7426",
+        "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.6?package-id=f5088df779370153",
+        "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.6?package-id=e010cbda95fe4539",
+        "pkg:maven/org.glassfish.jaxb/txw2@4.0.6?package-id=b83dd2e3bd5dea9c",
         "pkg:maven/org.hibernate.validator/hibernate-validator@9.0.1.Final?package-id=f077c896023f8158",
         "pkg:maven/org.jboss.logging/jboss-logging@3.6.3.Final?package-id=06f0af0a6c9c7f81",
         "pkg:maven/org.jspecify.jspecify/jspecify@1.0.0?package-id=ce2f7785e23400c6",
-        "pkg:maven/org.slf4j/jul-to-slf4j@2.0.17?package-id=a8e7a91409da565a",
-        "pkg:maven/org.slf4j/slf4j-api@2.0.17?package-id=5f301846c1a4c396",
+        "pkg:maven/org.slf4j/jul-to-slf4j@2.0.17?package-id=577f5f69811a0eb8",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.17?package-id=2dfeca8f85bfc67f",
         "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@4.0.6?package-id=71bbfd5d62a8f605",
         "pkg:maven/org.springframework.boot/spring-boot@4.0.6?package-id=acf647a18689ca61",
         "pkg:maven/org.springframework/spring-aop@7.0.7?package-id=22a8ab51f64150ab",
